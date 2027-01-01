@@ -8,4 +8,4 @@ Static one-page site, no build step. Upload the folder to any static host (Netli
 
 Every button is a mailto link to contact@proofmont.com.
 
-Before launch: add `assets/og.png` (1200x630) for link previews, or remove the og:image tag in index.html.
+- Social preview image is assets/og.jpg (1200x630).

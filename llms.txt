@@ -1,0 +1,14 @@
+# Proofmont
+
+> Proofmont finds what AI tools like ChatGPT get wrong about a brand's products, and fixes it. For US brands that sell online.
+
+- What we check: price and stock, names and details, reviews and stars, old and forgotten pages, access for AI search, and the answers AI gives to shoppers.
+- How it works: the brand sends one product link. It gets a list of what is wrong and what AI reads instead. Then Proofmont fixes it, and shows the before and after for every product.
+- Price: the first check is free and takes up to 2 business days. Fixes have one fixed price, agreed before the work starts.
+- What we don't promise: nobody can control what an AI tool answers. Proofmont fixes what the tools read.
+
+## Contact
+
+- [Website](https://proofmont.com/)
+- Email: contact@proofmont.com
+- [Instagram](https://www.instagram.com/proofmont)
